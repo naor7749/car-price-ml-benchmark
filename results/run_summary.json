@@ -1,0 +1,20 @@
+{
+  "training_rows_original": 3667,
+  "training_rows_used": 3637,
+  "invalid_zero_price_rows_removed": 30,
+  "evaluation_rows": 1034,
+  "selected_model": "XGBoost",
+  "selected_model_metrics": {
+    "Model": "XGBoost",
+    "CV_R2": 0.960482907295227,
+    "CV_R2_STD": 0.009220573472295164,
+    "CV_MAE": 1380.422900390625,
+    "CV_RMSE": 2056.8033935546873,
+    "Holdout_R2": 0.9626737833023071,
+    "Holdout_MAE": 1327.64404296875,
+    "Holdout_RMSE": 1928.070068359375,
+    "Holdout_MAPE": 0.04727768152952194
+  },
+  "reference_year_for_vehicle_age": 2024,
+  "random_state": 42
+}

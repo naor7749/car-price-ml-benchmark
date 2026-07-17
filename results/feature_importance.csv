@@ -1,0 +1,280 @@
+Feature,Importance
+Comfort_Rating,0.2154612
+Cylinders,0.13729846
+Engine_Displacement_L,0.09183575
+Vehicle_Age,0.070511065
+Condition_New,0.039983593
+Year,0.024573404
+Reliability_Rating,0.0196537
+Model_Pilot Sport,0.01805205
+Drivetrain_Rear-wheel Drive,0.01597156
+Engine_2.0L I4 16V MPFI DOHC Hybrid,0.014436477
+Transmission_Automatic CVT,0.014206659
+Value_For_Money_Rating,0.0138309
+Drivetrain_All-wheel Drive,0.012843734
+Engine_3.5L V6 24V GDI SOHC,0.01262054
+Engine_3.5L V6 24V GDI DOHC,0.011934094
+Engine_2.0L I4 16V GDI DOHC Turbo,0.011751364
+Mileage,0.011410055
+Exterior_Styling_Rating,0.011273064
+City_MPG,0.009435418
+Model_Civic Type R Touring,0.008402068
+Model_CR-V Hybrid Sport Touring,0.007973161
+Highway_MPG,0.007960212
+Engine_2.0L I4 16V GDI DOHC,0.007842421
+Model_Odyssey Elite,0.007829785
+Model_Pilot Elite,0.0071015665
+Fuel_Type_Gasoline,0.0070806625
+Transmission_Speeds,0.006109749
+Model_CR-V Hybrid Sport,0.005836073
+Model_Civic Sport,0.005227894
+Transmission_10-Speed Automatic,0.0049518445
+Drivetrain_Front-wheel Drive,0.004671068
+Model_Pilot EX-L 8-Passenger,0.00461238
+Engine_1.8L I4 16V MPFI SOHC,0.0043429094
+Model_Passport Sport,0.0038673286
+Engine_1.5L I4 16V GDI DOHC Turbo,0.0037680352
+Model_Accord Sport 1.5T,0.0036878989
+Model_Odyssey EX-L,0.003516763
+Model_Pilot Black Edition,0.003508188
+Model_S2000,0.003387278
+Model_Passport EX-L,0.0029629879
+Model_Pilot EX-L,0.0029180448
+Model_Odyssey Touring,0.0028723874
+Model_CR-V Hybrid Touring,0.0028489958
+Model_Ridgeline Black Edition,0.0028216077
+Model_Accord Sport 2.0T,0.002819594
+Model_infrequent_sklearn,0.0026863397
+Model_CR-V EX,0.0025677579
+Transmission_Automatic,0.0024524883
+Model_Pilot Touring 7-Passenger,0.0024337762
+Model_CR-V Touring,0.002421482
+Model_Pilot TrailSport,0.002340183
+Transmission_6-Speed Manual,0.0022309853
+Interior_Design_Rating,0.002222155
+Model_Pilot EX-L 7-Passenger,0.0021428592
+Condition_Used,0.002131731
+Model_Pilot Touring,0.002092238
+Performance_Rating,0.002059791
+Model_Pilot EX,0.0020520065
+Model_Passport Elite,0.0019835557
+Model_Civic EX,0.0019744465
+Model_HR-V LX,0.001942378
+Transmission_6-Speed Automatic,0.0019301329
+Model_Ridgeline RTL-E,0.0019229199
+Model_Civic LX,0.0018979481
+Model_Accord Hybrid Touring,0.001818264
+Exterior_Color_infrequent_sklearn,0.001779388
+Fuel_Type_Hybrid,0.0017293387
+Model_Pilot Touring 8-Passenger,0.0016601138
+Engine_2.2L I4 16V MPFI DOHC,0.0016544523
+Model_Fit LX,0.0016135984
+Model_CR-V EX-L,0.0015515517
+State_OR,0.0014453013
+Model_Ridgeline RTL,0.0014355285
+Engine_1.5L I4 16V GDI DOHC,0.0014018732
+State_MO,0.0013990245
+Engine_2.4L I4 16V GDI DOHC,0.0013173753
+State_AR,0.0013060725
+Engine_2.0L I4 16V MPFI DOHC,0.0012230043
+Model_Accord EX,0.0012203838
+State_FL,0.001213688
+Model_Ridgeline Sport,0.001201507
+Interior_Color_Black/Red,0.001169821
+Model_Odyssey LX,0.001159304
+Model_Accord LX,0.0011121463
+Exterior_Color_Red,0.0011008686
+Exterior_Color_Black,0.001099987
+Interior_Color_Red,0.0010934897
+Engine_4 Cylinder Engine,0.0009744734
+Model_Civic Sport Touring,0.000868305
+Model_Pilot LX,0.0008618092
+Model_Odyssey EX,0.00083703815
+Exterior_Color_Sonic Gray Pearl,0.00082930806
+State_NC,0.00081915024
+Model_CR-V Hybrid EX-L,0.0008164214
+State_VT,0.0008047047
+Model_CR-V LX,0.00075949443
+Model_HR-V EX-L,0.00075716386
+Transmission_continuously variable (m cvt),0.0007404811
+Engine_V6 Cylinder Engine,0.0007244375
+Model_HR-V Sport,0.00072289805
+Interior_Color_Black / Red,0.0007104732
+State_NY,0.00066418527
+Exterior_Color_Aegean Blue Metallic,0.0006475062
+Model_Accord EX-L,0.0006451999
+Transmission_infrequent_sklearn,0.0006397349
+Model_Passport TrailSport,0.00061867706
+Model_Accord Hybrid Base,0.00061670085
+Transmission_Manual,0.0006162954
+Engine_1.5L I4 16V MPFI DOHC Hybrid,0.0006158779
+Exterior_Color_Radiant Red Metallic,0.0006009014
+Model_Accord Sport SE,0.0005801455
+Engine_Intercooled Turbo Regular Unleaded I-4 2.0 L/122,0.0005792621
+State_AZ,0.0005730161
+State_NE,0.00055809127
+Model_Insight Touring,0.0005327185
+State_WA,0.0005239604
+State_SD,0.0005222201
+Model_Accord LX 1.5T,0.00051341695
+State_VA,0.00051020423
+Engine_1.5L I4 16V MPFI SOHC Hybrid,0.00050984503
+Model_Odyssey SE,0.00050485326
+State_SC,0.0004954224
+Transmission_electronic continuously variable,0.0004808099
+Model_Civic Touring,0.0004803213
+Condition_Honda Certified,0.00047612403
+Model_Odyssey Sport,0.00047196096
+Transmission_9-Speed Automatic,0.0004571506
+Model_Pilot Special Edition,0.0004535788
+Engine_Premium Unleaded V-6 3.5 L/212,0.00044417998
+Model_Clarity Plug-In Hybrid Touring,0.00043875165
+State_CA,0.00042818094
+Model_Accord Touring,0.00042672397
+Transmission_continuously variable w/sport mode,0.00042097626
+Model_Civic Si Base,0.00040719158
+State_AL,0.00039913366
+Engine_2.4L I4 16V MPFI DOHC,0.00039910994
+State_NJ,0.00039225782
+Consumer_Review_#,0.00038880733
+State_CO,0.000382427
+Drivetrain_FWD,0.00037489197
+State_IA,0.00035979203
+Engine_3.5L V6 24V MPFI SOHC,0.00035933338
+State_LA,0.0003574501
+Model_Accord EX 1.5T,0.00033727405
+Exterior_Color_White,0.000321688
+Consumer_Rating,0.00031401755
+Exterior_Color_Crystal Black Pearl,0.00031306507
+State_TX,0.00031149705
+Model_CR-V Hybrid EX,0.0003108517
+Engine_1.5L I4 16V MPFI SOHC,0.0003042073
+Model_Civic EX-T,0.00030027755
+Exterior_Color_Gray,0.00029443062
+State_ID,0.0002829029
+Drivetrain_Four-wheel Drive,0.0002828002
+State_MA,0.00027691564
+State_MI,0.00026371368
+State_MN,0.00025799355
+State_PA,0.00025537726
+State_TN,0.00025410426
+Transmission_CVT,0.00024529127
+Interior_Color_Gray,0.00022895656
+State_IL,0.00020881918
+Interior_Color_Mocha,0.000208053
+Exterior_Color_Boost Blue Pearl,0.00019455308
+Exterior_Color_Lunar Silver Metallic,0.00019286729
+Exterior_Color_Modern Steel Metallic,0.00019036951
+Exterior_Color_Obsidian Blue Pearl,0.00017715264
+Transmission_5-Speed Automatic,0.0001746849
+Exterior_Color_Radiant Red Metallic II,0.00016696284
+Model_HR-V EX,0.00016684693
+Exterior_Color_Blue,0.0001539954
+State_OH,0.00014467388
+Drivetrain_AWD,0.00014161834
+Exterior_Color_Platinum White Pearl,0.00013193444
+Model_Accord Hybrid EX-L,0.00013068492
+Exterior_Color_Silver,0.00012706783
+State_IN,0.00012468101
+Interior_Color_Black,0.000116303796
+State_KS,0.00010647294
+Interior_Color_Ivory,8.978119e-05
+Engine_infrequent_sklearn,8.534516e-05
+State_GA,8.2954684e-05
+Exterior_Color_Polished Metal Metallic,8.237708e-05
+Interior_Color_infrequent_sklearn,7.958277e-05
+Interior_Color_Beige,7.8716e-05
+Model_HR-V EX-L w/Navigation,6.622014e-05
+State_CT,5.8290712e-05
+State_WI,3.6164536e-05
+State_OK,3.4004606e-05
+Exterior_Color_Still Night Pearl,3.3705558e-06
+Exterior_Color_Rallye Red,1.301038e-06
+Exterior_Color_Alabaster Silver Metallic,0.0
+Exterior_Color_Black Copper Pearl,0.0
+Exterior_Color_Gold,0.0
+Exterior_Color_Deep Scarlet Pearl,0.0
+Exterior_Color_Crystal Black,0.0
+Exterior_Color_Dark Cherry Pearl,0.0
+Exterior_Color_Cosmic Blue Metallic,0.0
+Exterior_Color_Crystal,0.0
+State_MD,0.0
+State_KY,0.0
+Model_Accord Crosstour EX-L,0.0
+Engine_Regular Unleaded V-6 3.5 L/212,0.0
+State_AK,0.0
+Model_Accord Touring 2.0T,0.0
+Engine_Regular Unleaded I-4 2.0 L/122,0.0
+State_DE,0.0
+Model_Accord Sport,0.0
+Model_Accord Hybrid Sport,0.0
+Exterior_Color_Championship White,0.0
+Exterior_Color_Canyon,0.0
+State_ME,0.0
+State_MS,0.0
+State_MT,0.0
+State_ND,0.0
+Exterior_Color_Lunar,0.0
+Exterior_Color_Green,0.0
+Transmission_5-SPEED A/T,0.0
+Transmission_5-Speed Manual,0.0
+Transmission_6-SPEED A/T,0.0
+Transmission_9-SPEED A/T,0.0
+Transmission_10 speed automatic,0.0
+Transmission_10-SPEED A/T,0.0
+Fuel_Type_infrequent_sklearn,0.0
+Interior_Color_Blk Lth,0.0
+Model_Passport Touring,0.0
+Model_Pilot EX-L w/ Navigation,0.0
+Model_Ridgeline RTL-T,0.0
+Interior_Color_Red / Black,0.0
+Interior_Color_Tan,0.0
+Interior_Color_Truffle,0.0
+Interior_Color_Nh-883p/Black,0.0
+Exterior_Color_Pearl,0.0
+Exterior_Color_Platinum,0.0
+Exterior_Color_Platinum White,0.0
+Exterior_Color_Pacific Pewter Metallic,0.0
+Exterior_Color_Maroon,0.0
+Exterior_Color_Milano Red,0.0
+Exterior_Color_Silver Metallic,0.0
+Exterior_Color_Taffeta White,0.0
+Exterior_Color_Steel Sapphire Metallic,0.0
+Exterior_Color_Sky,0.0
+Exterior_Color_Urban Gray Pearl,0.0
+Exterior_Color_White Orchid Pearl,0.0
+Exterior_Color_White Diamond Pearl,0.0
+Interior_Color_Black / Gray,0.0
+Interior_Color_Black / Ivory,0.0
+Exterior_Color_Lunar Silver,0.0
+Exterior_Color_Meteorite Gray Metallic,0.0
+Exterior_Color_Mountain Air Metallic,0.0
+Exterior_Color_Radiant Red,0.0
+Transmission_4-Speed Automatic,0.0
+Transmission_1-Speed CVT with Overdrive,0.0
+Model_Insight EX,0.0
+Model_Fit Sport,0.0
+Model_Civic EX-L,0.0
+Model_CR-Z EX,0.0
+Model_CR-V Special Edition,0.0
+Transmission_OTHER,0.0
+Model_Civic Si,0.0
+Model_Clarity Plug-In Hybrid Base,0.0
+Model_Crosstour EX-L,0.0
+Model_Element EX,0.0
+Engine_1.5L I4 16V DOHC,0.0
+Transmission_continuously variable automatic,0.0
+Transmission_continuously variable,0.0
+Transmission_Variable,0.0
+Engine_2.0L I4 16V GDI DOHC Hybrid,0.0
+Engine_Gas/Electric I-4 1.5 L/91,0.0
+Engine_Gas/Electric I-4 2.0 L/122,0.0
+Engine_Intercooled Turbo Premium Unleaded I-4 1.5 L/91,0.0
+State_NV,0.0
+State_NM,0.0
+Engine_Intercooled Turbo Regular Unleaded I-4 1.5 L/91,0.0
+State_NH,0.0
+State_UT,0.0
+State_WV,0.0
+State_WY,0.0
+State_infrequent_sklearn,0.0
